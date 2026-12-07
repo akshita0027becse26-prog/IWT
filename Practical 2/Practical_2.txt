@@ -17,6 +17,4 @@ Key Elements Used:
 6. Hyperlinks (<a href="...">): Link to external websites (target="_blank"), email addresses (mailto:), and page anchors (#top).
 
 Conclusion- 
-Through this experiment, I learned how to create a basic personal profile webpage using HTML5. I understood the basic structure of an HTML5 document and the use of different heading and paragraph tags to organize content. I also learned how to apply text formatting elements such as bold, italic and underline, add comments in HTML code, and create hyperlinks to connect webpages. This experiment improved my understanding of basic HTML5 elements and helped me develop the skills required to create a simple and wellstructured personal webpage. 
-
- 
+Through this experiment, I learned how to create a basic personal profile webpage using HTML5. I understood the basic structure of an HTML5 document and the use of different heading and paragraph tags to organize content. I also learned how to apply text formatting elements such as bold, italic and underline, add comments in HTML code, and create hyperlinks to connect webpages. This experiment improved my understanding of basic HTML5 elements and helped me develop the skills required to create a simple and wellstructured personal webpage.
